@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-13",
+ "as_of": "2026-12-02",
  "dataset": "outages",
  "fields": {
   "power_days": {
@@ -285,51 +285,51 @@
  ],
  "min_reports": 3,
  "period": {
-  "from": "2025-11-13",
-  "to": "2026-11-12"
+  "from": "2025-12-02",
+  "to": "2026-12-01"
  },
  "rows": [
   {
    "flags": [],
-   "power_days": 51,
-   "power_reports": 819,
+   "power_days": 48,
+   "power_reports": 774,
    "ward_no": 1,
-   "water_days": 50,
-   "water_reports": 460
+   "water_days": 49,
+   "water_reports": 449
   },
   {
    "flags": [],
-   "power_days": 100,
-   "power_reports": 1095,
+   "power_days": 96,
+   "power_reports": 1061,
    "ward_no": 2,
-   "water_days": 79,
-   "water_reports": 814
+   "water_days": 76,
+   "water_reports": 789
   },
   {
    "flags": [],
-   "power_days": 90,
-   "power_reports": 902,
+   "power_days": 86,
+   "power_reports": 874,
    "ward_no": 3,
-   "water_days": 57,
-   "water_reports": 521
+   "water_days": 54,
+   "water_reports": 494
   },
   {
    "flags": [],
-   "power_days": 151,
-   "power_reports": 1117,
+   "power_days": 141,
+   "power_reports": 1069,
    "ward_no": 4,
-   "water_days": 24,
-   "water_reports": 264
+   "water_days": 21,
+   "water_reports": 243
   },
   {
    "flags": [
     "partly_eskom"
    ],
-   "power_days": 24,
-   "power_reports": 300,
+   "power_days": 23,
+   "power_reports": 287,
    "ward_no": 5,
-   "water_days": 40,
-   "water_reports": 409
+   "water_days": 38,
+   "water_reports": 397
   },
   {
    "flags": [
@@ -339,7 +339,7 @@
    "power_reports": null,
    "ward_no": 6,
    "water_days": 3,
-   "water_reports": 40
+   "water_reports": 39
   },
   {
    "flags": [
@@ -348,40 +348,40 @@
    "power_days": null,
    "power_reports": null,
    "ward_no": 7,
-   "water_days": 34,
-   "water_reports": 334
+   "water_days": 32,
+   "water_reports": 317
   },
   {
    "flags": [],
-   "power_days": 11,
-   "power_reports": 215,
+   "power_days": 8,
+   "power_reports": 202,
    "ward_no": 8,
-   "water_days": 22,
-   "water_reports": 361
+   "water_days": 20,
+   "water_reports": 326
   },
   {
    "flags": [],
-   "power_days": 112,
-   "power_reports": 1078,
+   "power_days": 104,
+   "power_reports": 994,
    "ward_no": 9,
    "water_days": 34,
-   "water_reports": 368
+   "water_reports": 360
   },
   {
    "flags": [],
-   "power_days": 178,
-   "power_reports": 1456,
+   "power_days": 170,
+   "power_reports": 1411,
    "ward_no": 10,
-   "water_days": 69,
-   "water_reports": 527
+   "water_days": 65,
+   "water_reports": 476
   },
   {
    "flags": [],
-   "power_days": 60,
-   "power_reports": 628,
+   "power_days": 55,
+   "power_reports": 575,
    "ward_no": 11,
-   "water_days": 51,
-   "water_reports": 464
+   "water_days": 47,
+   "water_reports": 430
   },
   {
    "flags": [
@@ -391,7 +391,7 @@
    "power_reports": null,
    "ward_no": 12,
    "water_days": 14,
-   "water_reports": 199
+   "water_reports": 193
   },
   {
    "flags": [
@@ -400,8 +400,8 @@
    "power_days": null,
    "power_reports": null,
    "ward_no": 13,
-   "water_days": 20,
-   "water_reports": 182
+   "water_days": 19,
+   "water_reports": 174
   },
   {
    "flags": [
@@ -410,16 +410,16 @@
    "power_days": null,
    "power_reports": null,
    "ward_no": 14,
-   "water_days": 31,
-   "water_reports": 323
+   "water_days": 24,
+   "water_reports": 263
   },
   {
    "flags": [],
-   "power_days": 68,
-   "power_reports": 700,
+   "power_days": 65,
+   "power_reports": 678,
    "ward_no": 15,
-   "water_days": 70,
-   "water_reports": 688
+   "water_days": 63,
+   "water_reports": 634
   },
   {
    "flags": [
@@ -428,8 +428,8 @@
    "power_days": null,
    "power_reports": null,
    "ward_no": 16,
-   "water_days": 11,
-   "water_reports": 222
+   "water_days": 10,
+   "water_reports": 214
   },
   {
    "flags": [
@@ -438,8 +438,8 @@
    "power_days": null,
    "power_reports": null,
    "ward_no": 17,
-   "water_days": 27,
-   "water_reports": 276
+   "water_days": 25,
+   "water_reports": 258
   },
   {
    "flags": [
@@ -455,11 +455,11 @@
    "flags": [
     "partly_eskom"
    ],
-   "power_days": 111,
-   "power_reports": 834,
+   "power_days": 107,
+   "power_reports": 794,
    "ward_no": 19,
-   "water_days": 30,
-   "water_reports": 339
+   "water_days": 28,
+   "water_reports": 309
   },
   {
    "flags": [
@@ -469,15 +469,15 @@
    "power_reports": null,
    "ward_no": 20,
    "water_days": 13,
-   "water_reports": 197
+   "water_reports": 189
   },
   {
    "flags": [],
-   "power_days": 58,
-   "power_reports": 584,
+   "power_days": 53,
+   "power_reports": 551,
    "ward_no": 21,
-   "water_days": 75,
-   "water_reports": 723
+   "water_days": 72,
+   "water_reports": 701
   },
   {
    "flags": [
@@ -486,18 +486,18 @@
    "power_days": null,
    "power_reports": null,
    "ward_no": 22,
-   "water_days": 12,
-   "water_reports": 206
+   "water_days": 11,
+   "water_reports": 197
   },
   {
    "flags": [
     "partly_eskom"
    ],
-   "power_days": 41,
-   "power_reports": 377,
+   "power_days": 39,
+   "power_reports": 348,
    "ward_no": 23,
-   "water_days": 34,
-   "water_reports": 412
+   "water_days": 31,
+   "water_reports": 383
   },
   {
    "flags": [
@@ -507,7 +507,7 @@
    "power_reports": null,
    "ward_no": 24,
    "water_days": 2,
-   "water_reports": 76
+   "water_reports": 70
   },
   {
    "flags": [
@@ -516,26 +516,26 @@
    "power_days": null,
    "power_reports": null,
    "ward_no": 25,
-   "water_days": 32,
-   "water_reports": 369
+   "water_days": 30,
+   "water_reports": 354
   },
   {
    "flags": [
     "partly_eskom"
    ],
-   "power_days": 161,
-   "power_reports": 1504,
+   "power_days": 151,
+   "power_reports": 1376,
    "ward_no": 26,
-   "water_days": 60,
-   "water_reports": 520
+   "water_days": 59,
+   "water_reports": 508
   },
   {
    "flags": [],
-   "power_days": 117,
-   "power_reports": 1105,
+   "power_days": 112,
+   "power_reports": 1022,
    "ward_no": 27,
-   "water_days": 36,
-   "water_reports": 378
+   "water_days": 34,
+   "water_reports": 363
   },
   {
    "flags": [
@@ -544,60 +544,60 @@
    "power_days": null,
    "power_reports": null,
    "ward_no": 28,
-   "water_days": 33,
-   "water_reports": 354
+   "water_days": 31,
+   "water_reports": 340
   },
   {
    "flags": [],
-   "power_days": 114,
-   "power_reports": 772,
+   "power_days": 106,
+   "power_reports": 724,
    "ward_no": 29,
    "water_days": 7,
-   "water_reports": 181
+   "water_reports": 174
   },
   {
    "flags": [],
-   "power_days": 146,
-   "power_reports": 1007,
+   "power_days": 134,
+   "power_reports": 935,
    "ward_no": 30,
-   "water_days": 12,
-   "water_reports": 176
+   "water_days": 8,
+   "water_reports": 151
   },
   {
    "flags": [
     "partly_eskom"
    ],
-   "power_days": 92,
-   "power_reports": 642,
+   "power_days": 87,
+   "power_reports": 602,
    "ward_no": 31,
-   "water_days": 17,
-   "water_reports": 230
+   "water_days": 15,
+   "water_reports": 207
   },
   {
    "flags": [
     "partly_eskom"
    ],
-   "power_days": 62,
-   "power_reports": 467,
+   "power_days": 56,
+   "power_reports": 435,
    "ward_no": 32,
    "water_days": 1,
-   "water_reports": 132
+   "water_reports": 128
   },
   {
    "flags": [],
-   "power_days": 198,
-   "power_reports": 1540,
+   "power_days": 192,
+   "power_reports": 1487,
    "ward_no": 33,
    "water_days": 3,
-   "water_reports": 55
+   "water_reports": 53
   },
   {
    "flags": [],
-   "power_days": 136,
-   "power_reports": 965,
+   "power_days": 131,
+   "power_reports": 928,
    "ward_no": 34,
    "water_days": 0,
-   "water_reports": 52
+   "water_reports": 48
   },
   {
    "flags": [
@@ -607,7 +607,7 @@
    "power_reports": null,
    "ward_no": 35,
    "water_days": 2,
-   "water_reports": 48
+   "water_reports": 43
   },
   {
    "flags": [
@@ -617,47 +617,47 @@
    "power_reports": null,
    "ward_no": 36,
    "water_days": 0,
-   "water_reports": 20
+   "water_reports": 19
   },
   {
    "flags": [],
    "power_days": 96,
-   "power_reports": 666,
+   "power_reports": 653,
    "ward_no": 37,
    "water_days": 1,
    "water_reports": 31
   },
   {
    "flags": [],
-   "power_days": 125,
-   "power_reports": 792,
+   "power_days": 118,
+   "power_reports": 754,
    "ward_no": 38,
    "water_days": 0,
-   "water_reports": 55
+   "water_reports": 54
   },
   {
    "flags": [],
-   "power_days": 126,
-   "power_reports": 1113,
+   "power_days": 125,
+   "power_reports": 1090,
    "ward_no": 39,
    "water_days": 6,
-   "water_reports": 106
+   "water_reports": 102
   },
   {
    "flags": [],
-   "power_days": 203,
-   "power_reports": 1387,
+   "power_days": 197,
+   "power_reports": 1352,
    "ward_no": 40,
    "water_days": 1,
    "water_reports": 28
   },
   {
    "flags": [],
-   "power_days": 109,
-   "power_reports": 754,
+   "power_days": 104,
+   "power_reports": 729,
    "ward_no": 41,
    "water_days": 1,
-   "water_reports": 69
+   "water_reports": 66
   },
   {
    "flags": [
@@ -666,368 +666,368 @@
    "power_days": null,
    "power_reports": null,
    "ward_no": 42,
-   "water_days": 10,
-   "water_reports": 164
+   "water_days": 9,
+   "water_reports": 146
   },
   {
    "flags": [],
-   "power_days": 253,
-   "power_reports": 2363,
+   "power_days": 240,
+   "power_reports": 2210,
    "ward_no": 43,
-   "water_days": 54,
-   "water_reports": 442
-  },
-  {
-   "flags": [],
-   "power_days": 148,
-   "power_reports": 1093,
-   "ward_no": 44,
-   "water_days": 18,
-   "water_reports": 194
-  },
-  {
-   "flags": [],
-   "power_days": 263,
-   "power_reports": 1907,
-   "ward_no": 45,
-   "water_days": 25,
-   "water_reports": 262
-  },
-  {
-   "flags": [],
-   "power_days": 168,
-   "power_reports": 1344,
-   "ward_no": 46,
-   "water_days": 23,
-   "water_reports": 234
-  },
-  {
-   "flags": [],
-   "power_days": 159,
-   "power_reports": 1325,
-   "ward_no": 47,
-   "water_days": 24,
-   "water_reports": 376
-  },
-  {
-   "flags": [],
-   "power_days": 268,
-   "power_reports": 2901,
-   "ward_no": 48,
-   "water_days": 24,
-   "water_reports": 248
+   "water_days": 52,
+   "water_reports": 427
   },
   {
    "flags": [],
    "power_days": 143,
-   "power_reports": 1077,
-   "ward_no": 49,
-   "water_days": 3,
-   "water_reports": 119
+   "power_reports": 1043,
+   "ward_no": 44,
+   "water_days": 16,
+   "water_reports": 182
   },
   {
    "flags": [],
-   "power_days": 113,
-   "power_reports": 873,
-   "ward_no": 50,
-   "water_days": 8,
+   "power_days": 244,
+   "power_reports": 1803,
+   "ward_no": 45,
+   "water_days": 24,
+   "water_reports": 245
+  },
+  {
+   "flags": [],
+   "power_days": 160,
+   "power_reports": 1282,
+   "ward_no": 46,
+   "water_days": 21,
+   "water_reports": 208
+  },
+  {
+   "flags": [],
+   "power_days": 147,
+   "power_reports": 1259,
+   "ward_no": 47,
+   "water_days": 19,
+   "water_reports": 321
+  },
+  {
+   "flags": [],
+   "power_days": 252,
+   "power_reports": 2742,
+   "ward_no": 48,
+   "water_days": 22,
+   "water_reports": 229
+  },
+  {
+   "flags": [],
+   "power_days": 137,
+   "power_reports": 1030,
+   "ward_no": 49,
+   "water_days": 3,
    "water_reports": 114
   },
   {
    "flags": [],
-   "power_days": 124,
-   "power_reports": 874,
-   "ward_no": 51,
-   "water_days": 1,
-   "water_reports": 64
+   "power_days": 111,
+   "power_reports": 847,
+   "ward_no": 50,
+   "water_days": 8,
+   "water_reports": 107
   },
   {
    "flags": [],
-   "power_days": 150,
-   "power_reports": 1078,
+   "power_days": 117,
+   "power_reports": 826,
+   "ward_no": 51,
+   "water_days": 1,
+   "water_reports": 62
+  },
+  {
+   "flags": [],
+   "power_days": 146,
+   "power_reports": 1053,
    "ward_no": 52,
    "water_days": 0,
    "water_reports": 32
   },
   {
    "flags": [],
-   "power_days": 174,
-   "power_reports": 1530,
+   "power_days": 161,
+   "power_reports": 1390,
    "ward_no": 53,
-   "water_days": 27,
-   "water_reports": 236
+   "water_days": 25,
+   "water_reports": 207
   },
   {
    "flags": [],
-   "power_days": 172,
-   "power_reports": 1332,
+   "power_days": 158,
+   "power_reports": 1225,
    "ward_no": 54,
-   "water_days": 41,
-   "water_reports": 392
+   "water_days": 38,
+   "water_reports": 368
   },
   {
    "flags": [],
-   "power_days": 211,
-   "power_reports": 2042,
+   "power_days": 198,
+   "power_reports": 1916,
    "ward_no": 55,
-   "water_days": 43,
-   "water_reports": 450
+   "water_days": 38,
+   "water_reports": 409
   },
   {
    "flags": [],
-   "power_days": 201,
-   "power_reports": 1608,
+   "power_days": 188,
+   "power_reports": 1415,
    "ward_no": 56,
    "water_days": 30,
-   "water_reports": 311
+   "water_reports": 303
   },
   {
    "flags": [],
-   "power_days": 148,
-   "power_reports": 1364,
+   "power_days": 141,
+   "power_reports": 1290,
    "ward_no": 57,
-   "water_days": 9,
-   "water_reports": 106
+   "water_days": 8,
+   "water_reports": 101
   },
   {
    "flags": [],
-   "power_days": 193,
-   "power_reports": 2277,
+   "power_days": 182,
+   "power_reports": 2205,
    "ward_no": 58,
-   "water_days": 33,
-   "water_reports": 431
-  },
-  {
-   "flags": [],
-   "power_days": 124,
-   "power_reports": 1615,
-   "ward_no": 59,
-   "water_days": 24,
-   "water_reports": 240
-  },
-  {
-   "flags": [],
-   "power_days": 296,
-   "power_reports": 4131,
-   "ward_no": 60,
-   "water_days": 46,
-   "water_reports": 628
-  },
-  {
-   "flags": [],
-   "power_days": 153,
-   "power_reports": 1317,
-   "ward_no": 61,
-   "water_days": 112,
-   "water_reports": 959
-  },
-  {
-   "flags": [],
-   "power_days": 164,
-   "power_reports": 1819,
-   "ward_no": 62,
-   "water_days": 57,
-   "water_reports": 595
-  },
-  {
-   "flags": [],
-   "power_days": 200,
-   "power_reports": 2458,
-   "ward_no": 63,
-   "water_days": 47,
-   "water_reports": 535
-  },
-  {
-   "flags": [],
-   "power_days": 119,
-   "power_reports": 1122,
-   "ward_no": 64,
-   "water_days": 55,
-   "water_reports": 464
-  },
-  {
-   "flags": [],
-   "power_days": 123,
-   "power_reports": 1009,
-   "ward_no": 65,
-   "water_days": 19,
-   "water_reports": 266
-  },
-  {
-   "flags": [],
-   "power_days": 154,
-   "power_reports": 1512,
-   "ward_no": 66,
-   "water_days": 41,
-   "water_reports": 536
-  },
-  {
-   "flags": [],
-   "power_days": 178,
-   "power_reports": 1346,
-   "ward_no": 67,
-   "water_days": 44,
-   "water_reports": 443
-  },
-  {
-   "flags": [],
-   "power_days": 83,
-   "power_reports": 737,
-   "ward_no": 68,
-   "water_days": 17,
-   "water_reports": 204
-  },
-  {
-   "flags": [],
-   "power_days": 184,
-   "power_reports": 1580,
-   "ward_no": 69,
-   "water_days": 48,
-   "water_reports": 496
-  },
-  {
-   "flags": [],
-   "power_days": 85,
-   "power_reports": 817,
-   "ward_no": 70,
-   "water_days": 108,
-   "water_reports": 852
-  },
-  {
-   "flags": [],
-   "power_days": 99,
-   "power_reports": 999,
-   "ward_no": 71,
-   "water_days": 50,
-   "water_reports": 391
-  },
-  {
-   "flags": [],
-   "power_days": 124,
-   "power_reports": 1035,
-   "ward_no": 72,
-   "water_days": 25,
-   "water_reports": 235
+   "water_days": 31,
+   "water_reports": 407
   },
   {
    "flags": [],
    "power_days": 121,
-   "power_reports": 1686,
-   "ward_no": 73,
-   "water_days": 49,
-   "water_reports": 616
+   "power_reports": 1580,
+   "ward_no": 59,
+   "water_days": 22,
+   "water_reports": 225
   },
   {
    "flags": [],
-   "power_days": 221,
-   "power_reports": 1348,
-   "ward_no": 74,
-   "water_days": 69,
-   "water_reports": 543
+   "power_days": 278,
+   "power_reports": 3967,
+   "ward_no": 60,
+   "water_days": 43,
+   "water_reports": 605
   },
   {
    "flags": [],
-   "power_days": 109,
-   "power_reports": 917,
-   "ward_no": 75,
-   "water_days": 24,
-   "water_reports": 314
-  },
-  {
-   "flags": [
-    "partly_eskom"
-   ],
-   "power_days": 37,
-   "power_reports": 339,
-   "ward_no": 76,
-   "water_days": 14,
-   "water_reports": 218
+   "power_days": 141,
+   "power_reports": 1247,
+   "ward_no": 61,
+   "water_days": 94,
+   "water_reports": 747
   },
   {
    "flags": [],
-   "power_days": 165,
-   "power_reports": 1198,
-   "ward_no": 77,
-   "water_days": 82,
-   "water_reports": 847
+   "power_days": 154,
+   "power_reports": 1734,
+   "ward_no": 62,
+   "water_days": 53,
+   "water_reports": 572
   },
   {
    "flags": [],
-   "power_days": 57,
-   "power_reports": 457,
-   "ward_no": 78,
-   "water_days": 18,
-   "water_reports": 249
+   "power_days": 193,
+   "power_reports": 2362,
+   "ward_no": 63,
+   "water_days": 43,
+   "water_reports": 510
   },
   {
    "flags": [],
-   "power_days": 54,
-   "power_reports": 451,
-   "ward_no": 79,
-   "water_days": 20,
-   "water_reports": 271
+   "power_days": 104,
+   "power_reports": 1012,
+   "ward_no": 64,
+   "water_days": 51,
+   "water_reports": 423
   },
   {
    "flags": [],
-   "power_days": 126,
-   "power_reports": 926,
-   "ward_no": 80,
-   "water_days": 3,
-   "water_reports": 52
+   "power_days": 116,
+   "power_reports": 960,
+   "ward_no": 65,
+   "water_days": 17,
+   "water_reports": 253
   },
   {
    "flags": [],
-   "power_days": 49,
-   "power_reports": 495,
-   "ward_no": 81,
-   "water_days": 12,
-   "water_reports": 198
+   "power_days": 148,
+   "power_reports": 1457,
+   "ward_no": 66,
+   "water_days": 38,
+   "water_reports": 497
+  },
+  {
+   "flags": [],
+   "power_days": 169,
+   "power_reports": 1282,
+   "ward_no": 67,
+   "water_days": 42,
+   "water_reports": 413
   },
   {
    "flags": [],
    "power_days": 80,
-   "power_reports": 646,
-   "ward_no": 82,
-   "water_days": 24,
-   "water_reports": 296
+   "power_reports": 719,
+   "ward_no": 68,
+   "water_days": 17,
+   "water_reports": 197
   },
   {
    "flags": [],
-   "power_days": 102,
-   "power_reports": 986,
-   "ward_no": 83,
-   "water_days": 43,
-   "water_reports": 491
+   "power_days": 174,
+   "power_reports": 1514,
+   "ward_no": 69,
+   "water_days": 46,
+   "water_reports": 485
+  },
+  {
+   "flags": [],
+   "power_days": 80,
+   "power_reports": 772,
+   "ward_no": 70,
+   "water_days": 106,
+   "water_reports": 836
+  },
+  {
+   "flags": [],
+   "power_days": 92,
+   "power_reports": 900,
+   "ward_no": 71,
+   "water_days": 45,
+   "water_reports": 364
+  },
+  {
+   "flags": [],
+   "power_days": 117,
+   "power_reports": 970,
+   "ward_no": 72,
+   "water_days": 22,
+   "water_reports": 213
+  },
+  {
+   "flags": [],
+   "power_days": 113,
+   "power_reports": 1387,
+   "ward_no": 73,
+   "water_days": 48,
+   "water_reports": 600
+  },
+  {
+   "flags": [],
+   "power_days": 203,
+   "power_reports": 1236,
+   "ward_no": 74,
+   "water_days": 63,
+   "water_reports": 503
+  },
+  {
+   "flags": [],
+   "power_days": 107,
+   "power_reports": 890,
+   "ward_no": 75,
+   "water_days": 21,
+   "water_reports": 291
   },
   {
    "flags": [
     "partly_eskom"
    ],
-   "power_days": 37,
-   "power_reports": 345,
+   "power_days": 33,
+   "power_reports": 311,
+   "ward_no": 76,
+   "water_days": 13,
+   "water_reports": 208
+  },
+  {
+   "flags": [],
+   "power_days": 149,
+   "power_reports": 1114,
+   "ward_no": 77,
+   "water_days": 81,
+   "water_reports": 828
+  },
+  {
+   "flags": [],
+   "power_days": 52,
+   "power_reports": 437,
+   "ward_no": 78,
+   "water_days": 16,
+   "water_reports": 230
+  },
+  {
+   "flags": [],
+   "power_days": 48,
+   "power_reports": 412,
+   "ward_no": 79,
+   "water_days": 19,
+   "water_reports": 257
+  },
+  {
+   "flags": [],
+   "power_days": 121,
+   "power_reports": 894,
+   "ward_no": 80,
+   "water_days": 3,
+   "water_reports": 51
+  },
+  {
+   "flags": [],
+   "power_days": 48,
+   "power_reports": 482,
+   "ward_no": 81,
+   "water_days": 11,
+   "water_reports": 191
+  },
+  {
+   "flags": [],
+   "power_days": 77,
+   "power_reports": 622,
+   "ward_no": 82,
+   "water_days": 23,
+   "water_reports": 282
+  },
+  {
+   "flags": [],
+   "power_days": 99,
+   "power_reports": 963,
+   "ward_no": 83,
+   "water_days": 41,
+   "water_reports": 475
+  },
+  {
+   "flags": [
+    "partly_eskom"
+   ],
+   "power_days": 36,
+   "power_reports": 331,
    "ward_no": 84,
    "water_days": 34,
-   "water_reports": 419
+   "water_reports": 409
   },
   {
    "flags": [
     "partly_eskom"
    ],
-   "power_days": 189,
-   "power_reports": 1250,
+   "power_days": 180,
+   "power_reports": 1195,
    "ward_no": 85,
-   "water_days": 29,
-   "water_reports": 281
+   "water_days": 28,
+   "water_reports": 275
   },
   {
    "flags": [
     "partly_eskom"
    ],
-   "power_days": 148,
-   "power_reports": 911,
+   "power_days": 144,
+   "power_reports": 876,
    "ward_no": 86,
    "water_days": 10,
-   "water_reports": 123
+   "water_reports": 118
   },
   {
    "flags": [
@@ -1043,11 +1043,11 @@
    "flags": [
     "partly_eskom"
    ],
-   "power_days": 119,
-   "power_reports": 764,
+   "power_days": 113,
+   "power_reports": 725,
    "ward_no": 88,
    "water_days": 5,
-   "water_reports": 74
+   "water_reports": 72
   },
   {
    "flags": [
@@ -1064,10 +1064,10 @@
     "partly_eskom"
    ],
    "power_days": 25,
-   "power_reports": 430,
+   "power_reports": 425,
    "ward_no": 90,
-   "water_days": 47,
-   "water_reports": 482
+   "water_days": 42,
+   "water_reports": 426
   },
   {
    "flags": [
@@ -1077,15 +1077,15 @@
    "power_reports": null,
    "ward_no": 91,
    "water_days": 1,
-   "water_reports": 38
+   "water_reports": 35
   },
   {
    "flags": [],
-   "power_days": 236,
-   "power_reports": 2075,
+   "power_days": 220,
+   "power_reports": 1936,
    "ward_no": 92,
-   "water_days": 39,
-   "water_reports": 421
+   "water_days": 36,
+   "water_reports": 401
   },
   {
    "flags": [
@@ -1095,7 +1095,7 @@
    "power_reports": null,
    "ward_no": 93,
    "water_days": 0,
-   "water_reports": 14
+   "water_reports": 13
   },
   {
    "flags": [
@@ -1105,7 +1105,7 @@
    "power_reports": null,
    "ward_no": 94,
    "water_days": 12,
-   "water_reports": 112
+   "water_reports": 111
   },
   {
    "flags": [
@@ -1115,7 +1115,7 @@
    "power_reports": null,
    "ward_no": 95,
    "water_days": 0,
-   "water_reports": 44
+   "water_reports": 41
   },
   {
    "flags": [
@@ -1135,7 +1135,7 @@
    "power_reports": null,
    "ward_no": 97,
    "water_days": 0,
-   "water_reports": 88
+   "water_reports": 83
   },
   {
    "flags": [
@@ -1145,7 +1145,7 @@
    "power_reports": null,
    "ward_no": 98,
    "water_days": 6,
-   "water_reports": 67
+   "water_reports": 64
   },
   {
    "flags": [
@@ -1155,15 +1155,15 @@
    "power_reports": null,
    "ward_no": 99,
    "water_days": 6,
-   "water_reports": 97
+   "water_reports": 95
   },
   {
    "flags": [],
-   "power_days": 108,
-   "power_reports": 905,
+   "power_days": 101,
+   "power_reports": 762,
    "ward_no": 100,
-   "water_days": 81,
-   "water_reports": 694
+   "water_days": 77,
+   "water_reports": 656
   },
   {
    "flags": [
@@ -1177,19 +1177,19 @@
   },
   {
    "flags": [],
-   "power_days": 29,
-   "power_reports": 425,
+   "power_days": 28,
+   "power_reports": 407,
    "ward_no": 102,
-   "water_days": 9,
-   "water_reports": 149
+   "water_days": 7,
+   "water_reports": 131
   },
   {
    "flags": [],
    "power_days": 47,
-   "power_reports": 637,
+   "power_reports": 632,
    "ward_no": 103,
    "water_days": 20,
-   "water_reports": 231
+   "water_reports": 227
   },
   {
    "flags": [
@@ -1199,7 +1199,7 @@
    "power_reports": null,
    "ward_no": 104,
    "water_days": 5,
-   "water_reports": 74
+   "water_reports": 72
   },
   {
    "flags": [
@@ -1208,8 +1208,8 @@
    "power_days": null,
    "power_reports": null,
    "ward_no": 105,
-   "water_days": 36,
-   "water_reports": 313
+   "water_days": 34,
+   "water_reports": 286
   },
   {
    "flags": [
@@ -1219,7 +1219,7 @@
    "power_reports": null,
    "ward_no": 106,
    "water_days": 10,
-   "water_reports": 126
+   "water_reports": 122
   },
   {
    "flags": [
@@ -1228,8 +1228,8 @@
    "power_days": null,
    "power_reports": null,
    "ward_no": 107,
-   "water_days": 17,
-   "water_reports": 219
+   "water_days": 16,
+   "water_reports": 203
   },
   {
    "flags": [
@@ -1239,7 +1239,7 @@
    "power_reports": null,
    "ward_no": 108,
    "water_days": 10,
-   "water_reports": 138
+   "water_reports": 133
   },
   {
    "flags": [
@@ -1248,32 +1248,32 @@
    "power_days": null,
    "power_reports": null,
    "ward_no": 109,
-   "water_days": 45,
-   "water_reports": 351
+   "water_days": 43,
+   "water_reports": 340
   },
   {
    "flags": [],
-   "power_days": 94,
-   "power_reports": 695,
+   "power_days": 88,
+   "power_reports": 647,
    "ward_no": 110,
-   "water_days": 7,
-   "water_reports": 158
+   "water_days": 6,
+   "water_reports": 149
   },
   {
    "flags": [],
-   "power_days": 86,
-   "power_reports": 823,
+   "power_days": 81,
+   "power_reports": 776,
    "ward_no": 111,
-   "water_days": 34,
-   "water_reports": 453
+   "water_days": 31,
+   "water_reports": 434
   },
   {
    "flags": [],
-   "power_days": 78,
-   "power_reports": 782,
+   "power_days": 76,
+   "power_reports": 760,
    "ward_no": 112,
-   "water_days": 46,
-   "water_reports": 396
+   "water_days": 45,
+   "water_reports": 371
   },
   {
    "flags": [
@@ -1282,34 +1282,34 @@
    "power_days": null,
    "power_reports": null,
    "ward_no": 113,
-   "water_days": 19,
-   "water_reports": 236
+   "water_days": 18,
+   "water_reports": 226
   },
   {
    "flags": [
     "partly_eskom"
    ],
-   "power_days": 145,
-   "power_reports": 1405,
+   "power_days": 141,
+   "power_reports": 1371,
    "ward_no": 114,
    "water_days": 1,
    "water_reports": 51
   },
   {
    "flags": [],
-   "power_days": 99,
-   "power_reports": 839,
+   "power_days": 94,
+   "power_reports": 800,
    "ward_no": 115,
    "water_days": 15,
-   "water_reports": 195
+   "water_reports": 185
   },
   {
    "flags": [],
    "power_days": 30,
-   "power_reports": 408,
+   "power_reports": 394,
    "ward_no": 116,
-   "water_days": 10,
-   "water_reports": 184
+   "water_days": 8,
+   "water_reports": 171
   },
   {
    "flags": [
@@ -1318,18 +1318,18 @@
    "power_days": null,
    "power_reports": null,
    "ward_no": 117,
-   "water_days": 22,
-   "water_reports": 294
+   "water_days": 19,
+   "water_reports": 272
   },
   {
    "flags": [
     "partly_eskom"
    ],
-   "power_days": 205,
-   "power_reports": 1786,
+   "power_days": 198,
+   "power_reports": 1744,
    "ward_no": 118,
    "water_days": 30,
-   "water_reports": 288
+   "water_reports": 280
   }
  ],
  "schema_version": 1,
@@ -1346,7 +1346,7 @@
    "licence": "City of Cape Town Open Data Licence",
    "notes": "Mirrored locally and updated with deltas from https://services6.arcgis.com/nyYfO9SxHU2ChQd9/arcgis/rest/services/schema_jan2023_iso/FeatureServer/0. Requests are assigned to 2026 wards by their coordinates.",
    "publisher": "City of Cape Town",
-   "retrieved_at": "2026-11-16",
+   "retrieved_at": "2026-12-04",
    "title": "Service Requests Jan 2023 to Present",
    "url": "https://odp-cctegis.opendata.arcgis.com/datasets/da3b6d46845e4671bde500e8de7e1d3e"
   }
